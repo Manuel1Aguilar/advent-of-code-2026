@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Puzzle inputs are personal; Advent of Code asks people not to publish them
+[0-9]*input.txt
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Logs and env
+*.log
+npm-debug.log*
+.env
+.env.*
+
+# OS and editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
