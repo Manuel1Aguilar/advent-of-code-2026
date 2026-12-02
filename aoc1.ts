@@ -1,6 +1,6 @@
 import fs from 'node:fs' 
 
-const input = fs.readFileSync("1input.txt", "utf8").trimEnd().split("\n").map(Number)
+const input = fs.readFileSync("inputs/1input.txt", "utf8").trimEnd().split("\n").map(Number)
 
 function solveWithSort(list: number[]): number[]{
   const counts = new Map<number, number>()
