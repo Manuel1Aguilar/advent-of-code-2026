@@ -2,6 +2,10 @@
 
 Personal AoC solutions. I'm using it to learn TypeScript: explain unfamiliar syntax when it comes up, and review or suggest fixes in chat. Don't edit my solution files unless I ask; test ideas in a scratch file.
 
+## Learning log
+
+Each session with AoC work, update the learning log in project memory (`aoc-learning-log.md`): the day's entry (algorithm and TypeScript strengths, where I got stuck), recurring patterns, and the current assessment scores. I'll review it at the end of AoC.
+
 ## Layout
 
 - `aocN.ts`: one file per day, run directly (no build step).
